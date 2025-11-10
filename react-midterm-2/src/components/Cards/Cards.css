@@ -1,0 +1,156 @@
+.front {
+    position: absolute;
+    width: 447px;
+    height: 245px;
+    background: linear-gradient(#610595, #6348FE);
+    border-radius: 10px;
+    padding: 28px 32px 0px 32px;
+    box-shadow: 0px 39px 60px 0px #00000024;
+}
+
+.front h1 {
+    font-family: "spaceGrotesk";
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.circles {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 64px;
+}
+
+.circle1 {
+    background-color: #FFFFFF;
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+}
+
+.circle2 {
+    width: 21.13px;
+    height: 21.13px;
+    border: 1px solid #FFFFFF;
+    border-radius: 50%;
+}
+
+.back {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 447px;
+    height: 245px;
+    background: linear-gradient(#e4e5e9, #fff9f9, #D2D3D9);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0px 39px 60px 0px #00000024;
+}
+
+.date_div {
+    display: flex;
+    gap: 5px;
+}
+
+.front p,
+.front h1,
+.back h4 {
+    color: #FFFFFF;
+}
+
+.cvc_div {
+    background-color: #ADB5BE;
+    width: 361px;
+    height: 38px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    padding: 10px;
+    font-family: "spaceGrotesk";
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.cvc_top {
+    background-color: #2F2F2F;
+    height: 54px;
+    width: 100%;
+}
+
+.name_date {
+    display: flex;
+    justify-content: space-between;
+    font-family: "spaceGrotesk";
+}
+
+@media (max-width: 1250px) {
+
+    .front,
+    .back {
+        width: 285px;
+        height: 157px;
+    }
+
+    .circles {
+        gap: 10px;
+        margin-bottom: 37px;
+    }
+
+    .circle1 {
+        width: 30px;
+        height: 30px;
+    }
+
+    .circle2 {
+        width: 13.5px;
+        height: 13.5px;
+    }
+
+    .front h1 {
+        letter-spacing: 2.1px;
+        font-weight: 500;
+        margin-bottom: 17px;
+        font-size: 18px
+    }
+
+    .name_date {
+        font-size: 9px;
+    }
+
+    .cvc_top {
+        height: 34.6px;
+    }
+
+    .cvc_div {
+        width: 231px;
+        height: 30px;
+        padding: 8px;
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .back img {
+        width: 100px;
+    }
+
+    .front {
+        left: 0;
+        bottom: 0;
+        padding: 17.6px 27px 0px 19px;
+        z-index: 1;
+        box-shadow: 0px 39px 60px 0px #00000024;
+    }
+
+    .back {
+        right: 0;
+        top: 0;
+        gap: 15px;
+    }
+}

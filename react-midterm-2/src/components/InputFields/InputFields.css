@@ -1,0 +1,68 @@
+.form {
+    width: 381px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form h3 {
+    margin-top: 26px;
+    font-size: 12px;
+    margin-bottom: 9px;
+    font-family: "spaceGrotesk";
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.form input {
+    padding: 11px 16px;
+    border: 1px solid #DFDEE0;
+    border-radius: 8px;
+}
+
+.form input:focus {
+    outline: none;
+}
+
+.date input {
+    width: 80px;
+}
+
+.date {
+    display: flex;
+    gap: 10px;
+}
+
+.date_cvc {
+    display: flex;
+    gap: 20px;
+}
+
+.cvc input {
+    width: 191px;
+}
+
+.error_message {
+    font-family: "spaceGrotesk";
+    font-size: 12px;
+    color: red;
+    margin-top: 8px;
+}
+
+@media (max-width: 1250px) {
+    .form {
+        width: 327px;
+    }
+
+    .cvc input {
+        width: 137px;
+    }
+
+    .form h3 {
+        margin-top: 20px;
+    }
+
+    .confirm_btn,
+    .success_btn {
+        margin-top: 28px;
+    }
+}
